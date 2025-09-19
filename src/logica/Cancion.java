@@ -1,19 +1,21 @@
 package logica;
 
-
 public class Cancion {
+
     private String nombre;
     private String artista;
     private String duracion;
-    private String imagen;
     private String genero;
+    private String Musica;
+    private String imagen;
 
-    public Cancion(String nombre, String artista, String duracion, String imagen, String genero) {
+    public Cancion(String nombre, String artista, String duracion, String genero, String Musica, String imagen) {
         this.nombre = nombre;
         this.artista = artista;
         this.duracion = duracion;
-        this.imagen = imagen;
         this.genero = genero;
+        this.Musica = Musica;
+        this.imagen = imagen;
     }
 
     public String getNombre() {
@@ -28,16 +30,15 @@ public class Cancion {
         return duracion;
     }
 
-    public String getImagen() {
-        return imagen;
-    }
-
     public String getGenero() {
         return genero;
     }
 
-    @Override
-    public String toString() {
-        return nombre + " - " + artista;
+    public String getArchivoMusica() {
+        return Musica;
+    }
+
+    public String getImagen() {
+        return imagen;
     }
 }
